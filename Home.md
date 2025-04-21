@@ -20,6 +20,15 @@ $ sudoedit /etc/default/grub
 ...
 GRUB_THEME="/boot/grub/themes/lain/theme.txt"
 ```
+3. Set ```GRUB_GFXMODE=``` to the correct resolution:
+```bash
+GRUB_GFXMODE=1920x1080
+```
+4. Optionally, make Grub remember the last option selected by modifying ```GRUB_DEFAULT=``` and ```GRUB_SAVEDEFAULT=```:
+```bash
+GRUB_DEFAULT=saved
+GRUB_SAVEDEFAULT=true # Make sure to uncomment this one.
+```
 
 # Special thanks
 - [AdisonCavani/distro-grub-themes](https://github.com/AdisonCavani/distro-grub-themes): Code reference;
