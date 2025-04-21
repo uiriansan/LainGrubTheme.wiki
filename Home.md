@@ -1,4 +1,4 @@
-<img src="https://github.com/uiriansan/LainGrubTheme/blob/main/preview.png" width="100%" />
+<img src="https://github.com/uiriansan/LainGrubTheme/blob/main/wiki/preview.png" width="100%" />
 
 This theme was designed for a 1920x1080 display. [This guide](https://github.com/uiriansan/LainGrubTheme/wiki/Customizing) explains how to customize it for a different resolution.
 
