@@ -4,6 +4,11 @@ There are some limits to what a GRUB theme can do. By default, some GRUB entries
 | ------ | ----- |
 | <img src="https://github.com/uiriansan/LainGrubTheme/blob/main/wiki/nopatch.png" width="100%" /> | <img src="https://github.com/uiriansan/LainGrubTheme/blob/main/wiki/preview.png" width="100%" /> |
 
+Just run the script:
+```bash
+$ cd LainGrubTheme/
+$ ./patch_entries.sh
+```
 ## Patching manually
 
 ### Removing the partition names from os-prober entries:
