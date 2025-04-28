@@ -1,4 +1,4 @@
-Let's start changing some values in ```/etc/default/grub/```:
+Let's start changing some values in ```/etc/default/grub```:
 
 1. Change Grub's resolution:
 ```bash
